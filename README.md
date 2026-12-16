@@ -1,4 +1,4 @@
-<p align="center"><img src="photo.jpg" width="140" alt="Bharath Kumar"></p>
+
 
 <h1 align="center">Bharath Kumar</h1>
 <p align="center">Computer Science Engineer · Android & Web Developer · Java Full Stack</p>
