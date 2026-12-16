@@ -1,4 +1,4 @@
-
+<p align="center"><img src="photo.jpg" width="140" alt="Bharath Kumar"></p>
 
 <h1 align="center">Bharath Kumar</h1>
 <p align="center">Computer Science Engineer · Android & Web Developer · Java Full Stack</p>
@@ -11,7 +11,7 @@
 
 ## Profile
 
-B.Tech graduate in Computer Science and Engineering from Amity University Haryana (2021 - 2025), with project experience in Android development using Kotlin and web development using java, JavaScript and Node.js.
+B.Tech graduate in Computer Science and Engineering from Amity University Haryana (2021 - 2025), with project experience in Android development using Kotlin and web development using JavaScript and Node.js.
 
 ## Current Focus
 
@@ -32,11 +32,20 @@ B.Tech graduate in Computer Science and Engineering from Amity University Haryan
 
 ## Projects
 
-| Project | Description | Technologies |
-|---|---|---|
-| **Pro-Fit** | Android fitness application with exercise information and user data storage | Kotlin, Muscle API, Firebase |
-| **My Grocery** | Android grocery application showing local store information | Kotlin, Location API, Firebase |
-| **Spotify Clone** | Responsive Spotify-style web application | HTML, CSS, JavaScript, Node.js, Express.js |
+### <img src="profit-logo.svg" width="28" alt="" align="top"> Pro-Fit
+An Android fitness application developed in Kotlin using Android Studio. It integrates the Muscle API to fetch exercise information and uses Firebase to store user information.
+
+**Technologies:** Kotlin, Android Studio, Muscle API, Firebase, Git
+
+### <img src="grocery-logo.svg" width="28" alt="" align="top"> My Grocery
+An Android grocery application developed in Kotlin using Android Studio. It uses the Location API to show local store information and Firebase to store user information.
+
+**Technologies:** Kotlin, Android Studio, Location API, Firebase, Git
+
+### <img src="music-logo.svg" width="28" alt="" align="top"> Spotify Clone
+A Spotify-style web application with a frontend built in HTML5, CSS3 and JavaScript and server-side functionality in Node.js and Express.js. The layout is responsive across desktops, laptops, tablets and smartphones.
+
+**Technologies:** HTML, CSS, JavaScript, Node.js, Express.js
 
 ## Certifications
 
