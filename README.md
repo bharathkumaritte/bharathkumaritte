@@ -1,4 +1,4 @@
-<p align="center"><img src="photo.jpg" width="140" alt="Bharath Kumar"></p>
+
 
 <h1 align="center">Bharath Kumar</h1>
 <p align="center">Computer Science Engineer · Android & Web Developer · Java Full Stack</p>
@@ -11,7 +11,7 @@
 
 ## Profile
 
-B.Tech graduate in Computer Science and Engineering from Amity University Haryana (2021 - 2025), with project experience in Android development using Kotlin and web development using JavaScript and Node.js.
+B.Tech graduate in Computer Science and Engineering from Amity University Haryana (2021 - 2025), with project experience in Android development using Kotlin and web development using  java,JavaScript and Node.js.
 
 ## Current Focus
 
