@@ -43,3 +43,7 @@ B.Tech graduate in Computer Science and Engineering from Amity University Haryan
 - Web Development, Artifintel in association with SkillVertex
 - Android Development, Udemy
 - Mastering Data Structures and Algorithms using C and C++, Udemy
+
+## Languages
+
+English · Telugu · Hindi · German
