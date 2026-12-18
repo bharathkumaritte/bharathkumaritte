@@ -1,7 +1,5 @@
- 
- 
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E9DFF,100:8B3DFF&height=200&section=header&text=Bharath%20Kumar&fontSize=30&fontColor=ffffff&fontAlignY=45" alt="Bharath Kumar" width="100%"></p>
-<p align="center">Computer Science Engineer · Android & Web Developer · Java Full Stack</p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E9DFF,100:8B3DFF&height=200&section=header&text=Bharath%20Kumar&fontSize=56&fontColor=ffffff&fontAlignY=45" alt="Bharath Kumar" width="100%"></p>
+<p align="center"><b>Full Stack Java · Android Development · Generative AI · RAG · LLMs</b></p>
 <p align="center">
   <a href="https://www.linkedin.com/in/itte-bharath-kumar-1581ab23a/"><img src="https://skillicons.dev/icons?i=linkedin" height="36" alt="LinkedIn"></a>&nbsp;
   <a href="mailto:bharathkumaritte@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="36" alt="Email"></a>
@@ -9,58 +7,89 @@
  
 ---
  
-## Profile
+## 👨‍💻 About Me
  
-B.Tech graduate in Computer Science and Engineering from Amity University Haryana (2021 - 2025), with project experience in Android development using Kotlin and web development using  java,JavaScript and Node.js.
+- 🎓 B.Tech in Computer Science & Engineering, Amity University Haryana (2021 – 2025)
+- 📱 Built Android apps with Kotlin and web apps with Java, JavaScript and Node.js
+- 🤖 Built Generative AI apps using RAG, LLMs, embeddings and vector search
  
-## Current Focus
+## 🎯 Current Focus
  
-**Java Full Stack Development:** Java, Spring, Hibernate, MySQL, React
+- ☕ **Java Full Stack:** Java, Spring, Hibernate, MySQL, React
+- 🧠 **Generative AI:** RAG, LLMs, Prompt Engineering, Embeddings, Vector Search
  
-## Core Technologies
+## 🛠️ Core Technologies
  
 <p><img src="https://skillicons.dev/icons?i=java,kotlin,js,react,nodejs,firebase,git,androidstudio" height="40" alt="Java, Kotlin, JavaScript, React, Node.js, Firebase, Git, Android Studio"></p>
  
-## Technical Skills
+## 🧰 Technical Skills
  
-| Area | Skills |
-|---|---|
-| Languages | Java, Kotlin, Python, C/C++, SQL, JavaScript, HTML/CSS |
-| Frameworks | React, Node.js, Express.js, Flutter, Bootstrap, WordPress |
-| Libraries | jQuery, Matplotlib, TensorFlow, Scikit-learn |
-| Tools | Git, Google Cloud Platform, VS Code, Visual Studio, IntelliJ, Eclipse, Android Studio |
+- **Languages:** Java, Kotlin, Python, C/C++, SQL, JavaScript, HTML/CSS
+- **Frameworks:** React, Node.js, Express.js, Flutter, Bootstrap, WordPress
+- **Generative AI:** RAG, LLMs, Prompt Engineering, Embeddings, Semantic Search, Hybrid Search (BM25 + Vector)
+- **AI Tools:** ChromaDB, Sentence Transformers, Hugging Face, Groq, Google Gemini, Streamlit
+- **Tools:** Git, Google Cloud Platform, VS Code, IntelliJ, Eclipse, Android Studio
  
-## Projects
+## 🚀 Projects
  
 ### 🤖 AskMyPDF: RAG Chatbot
-A Retrieval-Augmented Generation chatbot that answers questions about PDFs with numbered citations and a retrieved-evidence panel. It uses hybrid search (vector similarity and BM25 keyword search) and works with Groq or Google Gemini.
+- 📄 Chat with any PDF and get answers grounded in the document, not guesses
+- 🔢 Every answer includes **numbered citations** pointing to the source text
+- 🔍 **Evidence panel** shows the exact passages retrieved for each answer
+- ⚡ **Hybrid search** combines vector similarity (meaning) with BM25 (keywords) for better retrieval
+- 🔀 Switch between **Groq** and **Google Gemini** as the LLM
+- 🖥️ Simple, interactive web interface built with Streamlit
+- 🔗 [View repository](https://github.com/bharathkumaritte/RAG-CHATBOT)
  
-**Technologies:** Python, Streamlit, ChromaDB, Sentence Transformers, Groq, Gemini
+<p><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/ChromaDB-FF6F61?style=for-the-badge" alt="ChromaDB"> <img src="https://img.shields.io/badge/Sentence_Transformers-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"> <img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge" alt="Groq"> <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini"></p>
  
-[View repository](https://github.com/bharathkumaritte/RAG-CHATBOT)
+### <img src="profit-logo.svg" width="24" alt="" align="top"> Pro-Fit
+- 💪 Android fitness app for browsing exercises and workouts
+- 🌐 Pulls exercise details (muscle groups, instructions) from the **Muscle API**
+- 🔐 Stores user information securely with **Firebase**
+- 📱 Built natively in **Kotlin** using Android Studio
  
-### <img src="profit-logo.svg" width="28" alt="" align="top"> Pro-Fit
-An Android fitness application developed in Kotlin using Android Studio. It integrates the Muscle API to fetch exercise information and uses Firebase to store user information.
+<p><img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin"> <img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white" alt="Android Studio"> <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase"> <img src="https://img.shields.io/badge/Muscle_API-111827?style=for-the-badge" alt="Muscle API"> <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"></p>
  
-**Technologies:** Kotlin, Android Studio, Muscle API, Firebase, Git
+### <img src="grocery-logo.svg" width="24" alt="" align="top"> My Grocery
+- 🛒 Android grocery app for shopping from local stores
+- 📍 Uses the **Location API** to show nearby store information
+- 🔐 Stores user information with **Firebase**
+- 📱 Built natively in **Kotlin** using Android Studio
  
-### <img src="grocery-logo.svg" width="28" alt="" align="top"> My Grocery
-An Android grocery application developed in Kotlin using Android Studio. It uses the Location API to show local store information and Firebase to store user information.
+<p><img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin"> <img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white" alt="Android Studio"> <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase"> <img src="https://img.shields.io/badge/Location_API-4285F4?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location API"> <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"></p>
  
-**Technologies:** Kotlin, Android Studio, Location API, Firebase, Git
+### <img src="music-logo.svg" width="24" alt="" align="top"> Spotify Clone
+- 🎵 Spotify-style music web app with a clean, familiar layout
+- 📐 **Fully responsive** on desktops, laptops, tablets and smartphones
+- 🎨 Frontend built with HTML5, CSS3 and JavaScript
+- ⚙️ Backend server built with Node.js and Express.js
  
-### <img src="music-logo.svg" width="28" alt="" align="top"> Spotify Clone
-A Spotify-style web application with a frontend built in HTML5, CSS3 and JavaScript and server-side functionality in Node.js and Express.js. The layout is responsive across desktops, laptops, tablets and smartphones.
+<p><img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"> <img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css&logoColor=white" alt="CSS"> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"> <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"> <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express"></p>
  
-**Technologies:** HTML, CSS, JavaScript, Node.js, Express.js
+## 💼 Internship
  
-## Certifications
+### ☁️ Google Cloud Generative AI Virtual Intern
+**SmartBridge & SmartInternz** · 18 Sep 2024 – 29 Oct 2024 (6 weeks)
  
-- Web Development in association with SkillVertex
-- Android Development, Udemy
-- Mastering Data Structures and Algorithms using C and C++, Udemy
+- 🧠 Learned the fundamentals of **Generative AI** and **Large Language Models (LLMs)**
+- ✍️ Practiced **prompt engineering** to get better, more reliable model outputs
+- ☁️ Worked with **Google Cloud** AI services through hands-on tasks
+- 🔧 Applied this knowledge in my own RAG projects, including AskMyPDF
+- 🔗 [View certificate](https://REPLACE-WITH-SKILL-WALLET-CERTIFICATE-LINK) · ID: VIP-AI-2025-10149
  
-## Languages
+<p><img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud"> <img src="https://img.shields.io/badge/Generative_AI-8B3DFF?style=for-the-badge" alt="Generative AI"> <img src="https://img.shields.io/badge/LLMs-2E9DFF?style=for-the-badge" alt="LLMs"> <img src="https://img.shields.io/badge/Prompt_Engineering-111827?style=for-the-badge" alt="Prompt Engineering"></p>
+ 
+## 🏅 Certifications
+ 
+- 🥇 **Integrated Java Full Stack with DSA and Generative AI** (Gold, 97%) · NASSCOM / IT-ITeS SSC aligned · Nov 2026
+  <br>🔗 [View certificate](https://REPLACE-WITH-CERTIFICATE-LINK) · ID: FSP/2026/11/10527074
+- ☁️ **Google Cloud Generative AI Virtual Internship** · SmartBridge & SmartInternz · Jan 2025
+  <br>🔗 [View certificate](https://REPLACE-WITH-SKILL-WALLET-CERTIFICATE-LINK) · ID: VIP-AI-2025-10149
+- 📱 **The Complete Android 12 & Kotlin Development Masterclass** · Udemy · Oct 2023
+  <br>🔗 [View certificate](https://ude.my/UC-0bd4d4d2-59b9-4a17-a89a-99ff4214375b)
+ 
+## 🌐 Languages
  
 English · Telugu · Hindi · German
  
