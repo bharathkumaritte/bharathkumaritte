@@ -83,7 +83,7 @@
 ## 🏅 Certifications
  
 - 🥇 **Integrated Java Full Stack with DSA and Generative AI** (Gold, 97%) · NASSCOM / IT-ITeS SSC aligned · Nov 2026
-  <br>🔗 [View certificate](https://REPLACE-WITH-CERTIFICATE-LINK) · ID: FSP/2026/11/10527074
+  <br>🔗 [View certificate](https://fsp-assessment-certificates.s3.ap-southeast-1.amazonaws.com/%27/s3/buckets/fsp-assessment-certificates%27/Itte%2BBharath%2BKumar_167352274.pdf) · ID: FSP/2026/11/10527074
 - ☁️ **Google Cloud Generative AI Virtual Internship** · SmartBridge & SmartInternz · Jan 2025
   <br>🔗 [View certificate](https://fsp-assessment-certificates.s3.ap-southeast-1.amazonaws.com/%27/s3/buckets/fsp-assessment-certificates%27/Itte%2BBharath%2BKumar_167352274.pdf) · ID: VIP-AI-2025-10149
 - 📱 **The Complete Android 12 & Kotlin Development Masterclass** · Udemy · Oct 2023
