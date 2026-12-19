@@ -51,12 +51,16 @@
  
 <p><img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin"> <img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white" alt="Android Studio"> <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase"> <img src="https://img.shields.io/badge/Muscle_API-111827?style=for-the-badge" alt="Muscle API"> <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"></p>
  
-### <img src="grocery-logo.svg" width="24" alt="" align="top"> My Grocery
-- 🛒 Android grocery app for shopping from local stores
-- 📍 Uses the **Location API** to show nearby store information
+### <img src="safeshe-logo.svg" width="24" alt="" align="top"> SafeSHE
+- 🚨 Android women-safety app with a one-tap **PANIC** button
+- 📍 Texts your live Google Maps location to emergency contacts using the **Location API** and SMS
+- 📞 Calls the first emergency contact automatically; "I'm safe" stops the alert
+- 📢 **Shake the phone 3 times** to sound a loud siren, even in the background
+- ⚖️ Includes women's laws, helplines and self-defence guides
 - 🔐 Stores user information with **Firebase**
 - 📱 Built natively in **Kotlin** using Android Studio
- 
+- 🔗 [View repository](https://github.com/bharathkumaritte/SafeSHE)
+
 <p><img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin"> <img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white" alt="Android Studio"> <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase"> <img src="https://img.shields.io/badge/Location_API-4285F4?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location API"> <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"></p>
  
 ### <img src="music-logo.svg" width="24" alt="" align="top"> Spotify Clone
