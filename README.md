@@ -48,6 +48,7 @@
 - 🌐 Pulls exercise details (muscle groups, instructions) from the **Muscle API**
 - 🔐 Stores user information securely with **Firebase**
 - 📱 Built natively in **Kotlin** using Android Studio
+- 🔗 [View repository](https://github.com/bharathkumaritte/ProFit)
  
 <p><img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin"> <img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white" alt="Android Studio"> <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase"> <img src="https://img.shields.io/badge/Muscle_API-111827?style=for-the-badge" alt="Muscle API"> <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"></p>
  
