@@ -38,7 +38,6 @@
 - 🔍 **Evidence panel** shows the exact passages retrieved for each answer
 - ⚡ **Hybrid search** combines vector similarity (meaning) with BM25 (keywords) for better retrieval
 - 🔀 Switch between **Groq** and **Google Gemini** as the LLM
-- 🖥️ Simple, interactive web interface built with Streamlit
 - 🔗 [View repository](https://github.com/bharathkumaritte/RAG-CHATBOT)
  
 <p><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/ChromaDB-FF6F61?style=for-the-badge" alt="ChromaDB"> <img src="https://img.shields.io/badge/Sentence_Transformers-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"> <img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge" alt="Groq"> <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini"></p>
